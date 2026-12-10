@@ -4,7 +4,6 @@ A personal portfolio site: a single scrolling page that introduces me, shows my 
 
 Live: https://samaaaaaa.github.io/DevFolio/
 
-![Screenshot](screenshot.png)
 
 ## Stack
 
